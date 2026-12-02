@@ -168,6 +168,20 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
             android:text="Kelola Pengeluaran" />
+
+        <Button
+            android:id="@+id/btnMenuTransaksi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Daftar Transaksi" />
+
+        <Button
+            android:id="@+id/btnMenuLaporan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Laporan Bulanan" />
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

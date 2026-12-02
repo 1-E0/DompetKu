@@ -22,6 +22,8 @@ class MainActivity : AppCompatActivity() {
     private lateinit var btnKategori: Button
     private lateinit var btnIncome: Button
     private lateinit var btnExpense: Button
+    private lateinit var btnTransaksi: Button
+    private lateinit var btnLaporan: Button
     private lateinit var sp: SharedPreferences
 
     private val gson = Gson()
@@ -45,6 +47,8 @@ class MainActivity : AppCompatActivity() {
         btnKategori = findViewById(R.id.btnMenuKategori)
         btnIncome = findViewById(R.id.btnMenuIncome)
         btnExpense = findViewById(R.id.btnMenuExpense)
+        btnTransaksi = findViewById(R.id.btnMenuTransaksi)
+        btnLaporan = findViewById(R.id.btnMenuLaporan)
 
         btnKategori.setOnClickListener {
             startActivity(Intent(this, KategoriActivity::class.java))
@@ -56,6 +60,14 @@ class MainActivity : AppCompatActivity() {
 
         btnExpense.setOnClickListener {
             startActivity(Intent(this, ExpenseActivity::class.java))
+        }
+
+        btnTransaksi.setOnClickListener {
+            startActivity(Intent(this, TransaksiActivity::class.java))
+        }
+
+        btnLaporan.setOnClickListener {
+            startActivity(Intent(this, LaporanActivity::class.java))
         }
     }
 
@@ -78,7 +90,7 @@ class MainActivity : AppCompatActivity() {
             }
         }
 
-        // Hitung total pengeluaran
+
         val jsonExpense = sp.getString("spPengeluaran", null)
         if (jsonExpense != null) {
             val type = object : TypeToken<ArrayList<DcTransaksi>>() {}.type
