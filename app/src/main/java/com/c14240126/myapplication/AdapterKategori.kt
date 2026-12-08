@@ -7,7 +7,7 @@ import android.widget.ImageButton
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 
-class AdapterKategori(
+class   AdapterKategori(
     private val listKategori: ArrayList<DcKategori>,
     private val listener: OnAdapterListener
 ) : RecyclerView.Adapter<AdapterKategori.ViewHolder>() {

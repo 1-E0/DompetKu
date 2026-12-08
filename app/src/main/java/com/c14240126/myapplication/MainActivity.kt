@@ -9,6 +9,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.google.firebase.auth.FirebaseAuth
 import com.google.gson.Gson
 import com.google.gson.reflect.TypeToken
 import java.text.NumberFormat
@@ -24,6 +25,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var btnExpense: Button
     private lateinit var btnTransaksi: Button
     private lateinit var btnLaporan: Button
+    private lateinit var btnLogout: Button
     private lateinit var sp: SharedPreferences
 
     private val gson = Gson()
@@ -49,6 +51,7 @@ class MainActivity : AppCompatActivity() {
         btnExpense = findViewById(R.id.btnMenuExpense)
         btnTransaksi = findViewById(R.id.btnMenuTransaksi)
         btnLaporan = findViewById(R.id.btnMenuLaporan)
+        btnLogout = findViewById(R.id.btnMenuLogout)
 
         btnKategori.setOnClickListener {
             startActivity(Intent(this, KategoriActivity::class.java))
@@ -68,6 +71,12 @@ class MainActivity : AppCompatActivity() {
 
         btnLaporan.setOnClickListener {
             startActivity(Intent(this, LaporanActivity::class.java))
+        }
+
+        btnLogout.setOnClickListener {
+            FirebaseAuth.getInstance().signOut()
+            startActivity(Intent(this, LoginActivity::class.java))
+            finish()
         }
     }
 
