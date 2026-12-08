@@ -12,9 +12,9 @@
 
 ## Minggu 2 :
 
-Register dan terdaftar di Firestore (12/8/2026)
-Login menggunakan akun yang terdaftar (12/8/2026)
-Logout keluar dari akun (12/8/2026)
-CRUD transaksi ke Firestore (Sync)
-Sync bisa dilakukan per data / keseluruhan data
-Filter data
+1. Register dan terdaftar di Firestore (12/8/2026)
+2. Login menggunakan akun yang terdaftar (12/8/2026)
+3. Logout keluar dari akun (12/8/2026)
+4. CRUD transaksi ke Firestore (Sync)
+5. Sync bisa dilakukan per data / keseluruhan data
+6. Filter data
